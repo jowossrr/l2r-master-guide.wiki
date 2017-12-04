@@ -23,22 +23,21 @@ This page serves as a descriptive summary of possible ways of getting EXP, and h
 * Prioritize these missions highly, as waiting for time-consuming dailies to complete can be very time consuming.
 
 ### Subquest Missions and scrolls
-* Only do A+ scroll quests, never do B or C scrolls.
+* Only do A/S scroll quests, never do B/C scrolls.
 * Once you finish the first five, you can spend 50 red diamonds to do an additional 5.
-* price doubles to 100 and 200 for additional scroll uses, worthwhile only if you have an abundance of red jewels.
-* You can find C scrolls by farming field mobs, it is high recommended you farm field mobs once in a while.
+* price doubles to 100 and 200 for additional scroll uses, worthwhile only if you have an abundance of `red jewel`s.
+* You can find C scrolls by farming field mobs, it is recommended you farm field mobs if you find yourself low on scrolls.
 * Reset the subquest count by entering your inventory and clicking reset counts. [Button is here.](https://gyazo.com/3a9626c10d5983fc0692943e30882c25)
 
 ### Clan Shop EXP bundles
 * It takes 220 `[Clan Coin]`s to purchase 1 `[Greater Exp.]` and 10 `[Exp]`.
 * HOT time multiplier will affect the experience gained (This is game breaking huge stuff).
-* Maxxing Adena + PoB donations only provides 120 `[Clan Coin]`s, certain clan quests can reward you with more.
-* Typically you want to save your Elite Dungeon HOT time until you're done collecting coins so you can hand it all in.
+* Maxing Adena + PoB donations only provides 120 `[Clan Coin]`s, clan activities reward you with more.
+* Typically you want to save your Elite Dungeon HOT time until you're done collecting coins so you can hand it all in at once.
 * Prioritize this as one of the last things you do to allow yourself enough opportunities to collect coins.
 
 ### HOT time farming
 * The most optimized way to use HOT time is to group with 4 other competent members and train-pull multiple PoB-dropping elite mobs to AoE down. Yes, that means you can't AFK.
-* TODO: Offer a discord-like community for such events.
 * If you're solo, just find a big crowd and auto it.
 * Note, due to how HOT interacts with Clan Shop EXP bundles, be sure not to AFK farm your next day's HOT time.
 
