@@ -26,15 +26,6 @@ This page serves as a descriptive summary of possible ways of getting EXP, and h
 * Never ever spend red jewels on `Refresh to Highest Grade`. (TODO: link to resource management page)
 * Prioritize these missions highly, as waiting to refresh can be very time consuming
 
-### Weekly Missions
-* Missions are usually either kill X monsters, or kill a boss.
-* Some people argue you should pop your Einhasad's Blessing and gather plants then do weeklies, however I personally disagree because if you get an unlucky streak of boss missions you've lost potential farm time.
-* Prioritize these missions highly, they're very easy and brainless to do.
-
-### Experience Dungeon
-* If you want to AFK and guarantee yourself SSS as a ranged class, turn on soulshots, stand on a buff spawn and set auto-battle radius to melee.
-* I don't know jack shit about melee so do what it do.
-
 ### Clan Shop EXP bundles
 * It takes 220 `[Clan Coin]`s to purchase 1 `[Greater Exp.]` and 10 `[Exp]`.
 * HOT time multiplier will affect the experience gained (This is game breaking huge stuff).
@@ -47,6 +38,15 @@ This page serves as a descriptive summary of possible ways of getting EXP, and h
 * TODO: Offer a discord-like community for such events.
 * If you're solo, just find a big crowd and auto it.
 * Note, due to how HOT interacts with Clan Shop EXP bundles, be sure not to AFK farm your next day's HOT time.
+
+### Weekly Missions
+* Missions are usually either kill X monsters, or kill a boss.
+* Some people argue you should pop your '[Einhasad's Blessing]' and pick herbs then do weeklies, however I personally disagree because if you get an unlucky streak of boss missions you've lost potential farm time.
+* Prioritize these missions highly, they're very easy and brainless to do.
+
+### Experience Dungeon
+* If you want to AFK and guarantee yourself SSS as a ranged class, turn on soulshots, stand on a buff spawn and set auto-battle radius to melee.
+* I don't know jack shit about melee so do what it do.
 
 ### Einhasad's Blessing + Extraction Pit
 * If you plan to plains farm for an hour after collecting herbs, use S-grade E. Blessings, otherwise A-grade.
