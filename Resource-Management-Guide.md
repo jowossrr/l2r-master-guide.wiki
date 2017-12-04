@@ -9,12 +9,26 @@ The purpose of this page is to summarize the equivalent value of all currencies 
 * Pop an Einhasad's Blessing before picking herbs and field farming.
 * Find a guild that does fireplaces (1-3 levels per week) and levels their quest-giver staff.
 
-## Resources and Notes
+## Resources
 
 ### Summary
 
-| Resource | USD($) | Notes |
-|---|---|---|
+The 'effective cost' of each resource varies on limited shop deals, current in game events and balance changes.
+
+Everything below is assuming no special events using prices of the best value packages.
+
+
+| Resource                    | cost per USD | cost per Adena | cost per Red D. | Notes |
+|-----------------------------|--------|-------|
+| Upgrade Stone Selection Box | |      |
+| High-grade Equipment Box    |--------|      |
+| Adena | - | - |
+| Red Diamond | - | - |
+| Blue Diamond | - | - |
+| HP Potion | - | - |
+| MP Potion | - | - |
+| Soul Shot | - | - |
+| Teleportation Scroll | - | - |
 
 ### Daily Missions
 * The trick here is to maximize your chances of getting S/R daily quests.
