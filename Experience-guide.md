@@ -1,5 +1,4 @@
-# Tasks
-## These are the daily possible tasks, ranked in efficiency.
+# Ways to obtain EXP
 ### Easy shit that everyone knows
 1. Main Quest
 2. Daily Missions
