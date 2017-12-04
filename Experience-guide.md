@@ -16,7 +16,8 @@ This page serves as a descriptive summary of possible ways of getting EXP, and h
 ## Tips about easy shit that anyone can do
 
 ### Main Quest
-* Complete as you progress through levels for the rewards, otherwise usually not a priority. Being level blocked for more than **36 hours** is an indication **you are not leveling efficiently**.
+* Complete as you progress through levels for the rewards, otherwise usually not a priority.
+* Being underleveled for the Main Quest for more than **36 hours** is an indication **you are not leveling efficiently**.
 * Prioritize Main Quests last as part of your daily routine.
 
 ### Daily Missions
