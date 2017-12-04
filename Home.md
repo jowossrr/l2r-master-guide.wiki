@@ -7,7 +7,7 @@ The intention of this github wiki is to organize data and schools of thought on 
 
 ## How to contribute
 Send me pull requests or throw in mean comments, I'll address them as I find time.
-Or message me in Aden01, JoWoSSRR
+Or message me in `Aden01`, IGN: `JoWoSSRR`
 
 ## TODO list
 * Resource Management page on how to manage your red jewels, adena, runes, etc.
