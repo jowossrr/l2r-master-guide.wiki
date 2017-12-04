@@ -8,7 +8,7 @@ This page serves as a descriptive summary of possible ways of getting EXP, and h
 
 ### TL;DR POINT FORM NOTES ON SHIT YOU'RE PROBABLY NOT DOING.
 * Grinding monsters is not your main source of experience gain.
-* Buy Clan Shop Exp. Packages during Elite Dungeon HOT time for a huge EXP multiplier
+* Buy all Clan Shop Exp. packages, the tooltip is wrong and usually gives 2-3x more than what it says.
 * Reset subquest scrolls at least once a day.
 * Pop an Einhasad's Blessing before picking herbs and field farming.
 * Find a guild that does fireplaces (1-3 levels per week) and levels their quest-giver staff.
@@ -31,7 +31,7 @@ This page serves as a descriptive summary of possible ways of getting EXP, and h
 
 ### Clan Shop EXP bundles
 * It takes 220 `[Clan Coin]`s to purchase 1 `[Greater Exp.]` and 10 `[Exp]`.
-* HOT time multiplier will affect the experience gained (This is game breaking huge stuff).
+* The tooltip for how much EXP it gives is wrong, it gives 2-3x more.
 * Maxing Adena + PoB donations only provides 120 `[Clan Coin]`s, clan activities reward you with more.
 * Typically you want to save your Elite Dungeon HOT time until you're done collecting coins so you can hand it all in at once.
 * Prioritize this as one of the last things you do to allow yourself enough opportunities to collect coins.
