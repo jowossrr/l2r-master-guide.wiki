@@ -27,6 +27,12 @@ This page serves as a descriptive summary of possible ways of getting EXP, and h
 * Never ever spend red jewels on `Refresh to Highest Grade`. (TODO: link to resource management page)
 * Prioritize these missions highly, as waiting to refresh can be very time consuming
 
+### Subquest Missions and scrolls
+* Only do A+ scroll quests, never do B or C scrolls as the rewards for using the subquest spot is laughably low.
+* Once you finish the first five, you can spend 50/100/200 red diamonds to do an additional 5.
+* Reset the subquest count by entering your inventory and clicking reset counts.
+[](https://gyazo.com/3a9626c10d5983fc0692943e30882c25)
+
 ### Clan Shop EXP bundles
 * It takes 220 `[Clan Coin]`s to purchase 1 `[Greater Exp.]` and 10 `[Exp]`.
 * HOT time multiplier will affect the experience gained (This is game breaking huge stuff).
@@ -52,9 +58,3 @@ This page serves as a descriptive summary of possible ways of getting EXP, and h
 ### Einhasad's Blessing + Extraction Pit
 * If you plan to plains farm for an hour after collecting herbs, use S-grade E. Blessings, otherwise A-grade.
 * Prioritize yellow herbs, 50 yellow herbs can be crafted into S-grade E. Blessings.
-
-### Subquest Missions and scrolls
-* Only do A+ scroll quests, never do B or C scrolls as the rewards for using the subquest spot is laughably low.
-* Once you finish the first five, you can spend 50/100/200 red diamonds to do an additional 5.
-* Reset the subquest count by entering your inventory and clicking reset counts.
-![](https://gyazo.com/3a9626c10d5983fc0692943e30882c25)
