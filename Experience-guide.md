@@ -11,7 +11,7 @@ This page serves as a descriptive summary of possible ways of getting EXP, and h
 * Buy Clan Shop Exp. Packages during Elite Dungeon HOT time for a huge EXP multiplier
 * Reset subquest scrolls at least once a day.
 * Pop an Einhasad's Blessing before picking herbs and field farming.
-* Find a guild that does fireplaces (1-3 levels per week) and levels your quest-giver staff.
+* Find a guild that does fireplaces (1-3 levels per week) and levels their quest-giver staff.
 
 ## Tips about easy shit that anyone can do
 
