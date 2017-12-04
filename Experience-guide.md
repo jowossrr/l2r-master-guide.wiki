@@ -15,11 +15,6 @@ This page serves as a descriptive summary of possible ways of getting EXP, and h
 
 ## Tips about easy shit that anyone can do
 
-### Main Quest
-* Complete as you progress through levels for the rewards, otherwise usually not a priority.
-* Being underleveled for the Main Quest for more than **36 hours** is an indication **you are not leveling efficiently**.
-* Prioritize Main Quests last as part of your daily routine.
-
 ### Daily Missions
 * The trick here is to maximize your chances of getting R and S daily quests.
 * Refresh when you have 2-3 daily quests that're not R or S.
@@ -30,6 +25,7 @@ This page serves as a descriptive summary of possible ways of getting EXP, and h
 ### Subquest Missions and scrolls
 * Only do A+ scroll quests, never do B or C scrolls as the rewards for using the subquest spot is laughably low.
 * Once you finish the first five, you can spend 50/100/200 red diamonds to do an additional 5.
+* You can find C scrolls by farming field mobs, 25 C = 5 B = 1 A.
 * Reset the subquest count by entering your inventory and clicking reset counts. [Button is here.](https://gyazo.com/3a9626c10d5983fc0692943e30882c25)
 
 ### Clan Shop EXP bundles
@@ -45,6 +41,15 @@ This page serves as a descriptive summary of possible ways of getting EXP, and h
 * If you're solo, just find a big crowd and auto it.
 * Note, due to how HOT interacts with Clan Shop EXP bundles, be sure not to AFK farm your next day's HOT time.
 
+### Einhasad's Blessing + Extraction Pit
+* If you plan to plains farm for an hour after collecting herbs, use S-grade E. Blessings, otherwise A-grade.
+* Prioritize yellow herbs, 50 yellow herbs can be crafted into S-grade E. Blessings.
+
+### Main Quest
+* Complete as you progress through levels for the rewards, otherwise usually not a priority.
+* Being underleveled for the Main Quest for more than **36 hours** is an indication **you are not leveling efficiently**.
+* Prioritize Main Quests last as part of your daily routine.
+
 ### Weekly Missions
 * Missions are usually either kill X monsters, or kill a boss.
 * Some people argue you should pop your '[Einhasad's Blessing]' and pick herbs then do weeklies, however I personally disagree because if you get an unlucky streak of boss missions you've lost potential farm time.
@@ -53,7 +58,3 @@ This page serves as a descriptive summary of possible ways of getting EXP, and h
 ### Experience Dungeon
 * If you want to AFK and guarantee yourself SSS as a ranged class, turn on soulshots, stand on a buff spawn and set auto-battle radius to melee.
 * I don't know jack shit about melee so do what it do.
-
-### Einhasad's Blessing + Extraction Pit
-* If you plan to plains farm for an hour after collecting herbs, use S-grade E. Blessings, otherwise A-grade.
-* Prioritize yellow herbs, 50 yellow herbs can be crafted into S-grade E. Blessings.
