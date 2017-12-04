@@ -23,9 +23,10 @@ This page serves as a descriptive summary of possible ways of getting EXP, and h
 * Prioritize these missions highly, as waiting to refresh can be very time consuming
 
 ### Subquest Missions and scrolls
-* Only do A+ scroll quests, never do B or C scrolls as the rewards for using the subquest spot is laughably low.
-* Once you finish the first five, you can spend 50/100/200 red diamonds to do an additional 5.
-* You can find C scrolls by farming field mobs, 25 C = 5 B = 1 A.
+* Only do A+ scroll quests, never do B or C scrolls.
+* Once you finish the first five, you can spend 50 red diamonds to do an additional 5.
+* price doubles to 100 and 200 for additional scroll uses, worthwhile only if you have an abundance of red jewels.
+* You can find C scrolls by farming field mobs, it is high recommended you farm field mobs once in a while.
 * Reset the subquest count by entering your inventory and clicking reset counts. [Button is here.](https://gyazo.com/3a9626c10d5983fc0692943e30882c25)
 
 ### Clan Shop EXP bundles
