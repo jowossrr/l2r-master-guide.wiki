@@ -1,36 +1,59 @@
 # Ways to obtain EXP
 
-L2R is unlike your conventional K-MMORPG where leveling is defined by grinding monsters for experience. Yes, farming monsters does help you level up, however in the grand scheme of things, spending your red diamonds and abusing game mechanics is how most top players level.
+L2R is unlike your conventional K-MMORPG where leveling is defined by grinding monsters for experience.
+
+Yes, farming monsters does help you level up, however in the grand scheme of things, spending your red diamonds and abusing game mechanics is how most top players level.
 
 This page serves as a descriptive summary of possible ways of getting EXP, and how to get the most out of it.
 
-## TL;DR POINT FORM NOTES ON SHIT YOU'RE PROBABLY NOT DOING.
+### TL;DR POINT FORM NOTES ON SHIT YOU'RE PROBABLY NOT DOING.
+* Grinding monsters is not your main source of experience gain.
 * Buy Clan Shop Exp. Packages during Elite Dungeon HOT time for a huge EXP multiplier
 * Reset subquest scrolls at least once a day.
 * Pop an Einhasad's Blessing before picking herbs and field farming.
-* Find a guild that does fireplaces and auto-levels quest giver staff.
+* Find a guild that does fireplaces (1-3 levels per week) and levels your quest-giver staff.
 
-### Easy shit that everyone knows
-1. Main Quest
-Prioritize this last, you're likely to hit walls often and 
-2. Daily Missions
-3. Weekly Missions
-4. Experience Dungeon
-5. HOT time grinding
-6. Einhasad's Blessing + Herb gathering
+## Tips about easy shit that anyone can do
 
-## Mechanics that require knowledge/effort
-### HOT time affect Clan Shop EXP packages
+### Main Quest
+* Complete as you progress through levels for the rewards, otherwise usually not a priority. Being level blocked for more than **36 hours** is an indication **you are not leveling efficiently**.
+* Prioritize Main Quests last as part of your daily routine.
 
-Utilize 
+### Daily Missions
+* The trick here is to maximize your chances of getting R and S daily quests.
+* Refresh when you have 2-3 daily quests that're not R or S.
+* Dailies auto-complete on their over time, never spend time to explicitly complete them.
+* Never ever spend red jewels on `Refresh to Highest Grade`. (TODO: link to resource management page)
+* Prioritize these missions highly, as waiting to refresh can be very time consuming
 
+### Weekly Missions
+* Missions are usually either kill X monsters, or kill a boss.
+* Some people argue you should pop your Einhasad's Blessing and gather plants then do weeklies, however I personally disagree because if you get an unlucky streak of boss missions you've lost potential farm time.
+* Prioritize these missions highly, they're very easy and brainless to do.
+
+### Experience Dungeon
+* If you want to AFK and guarantee yourself SSS as a ranged class, turn on soulshots, stand on a buff spawn and set auto-battle radius to melee.
+* I don't know jack shit about melee so do what it do.
+
+### Clan Shop EXP bundles
+* It takes 220 `[Clan Coin]`s to purchase 1 `[Greater Exp.]` and 10 `[Exp]`.
+* HOT time multiplier will affect the experience gained (This is game breaking huge stuff).
+* Maxxing Adena + PoB donations only provides 120 `[Clan Coin]`s, certain clan quests can reward you with more.
+* Typically you want to save your Elite Dungeon HOT time until you're done collecting coins so you can hand it all in.
+* Prioritize this as one of the last things you do to allow yourself enough opportunities to collect coins.
+
+### HOT time farming
+* The most optimized way to use HOT time is to group with 4 other competent members and train-pull multiple PoB-dropping elite mobs to AoE down. Yes, that means you can't AFK.
+* TODO: Offer a discord-like community for such events.
+* If you're solo, just find a big crowd and auto it.
+* Note, due to how HOT interacts with Clan Shop EXP bundles, be sure not to AFK farm your next day's HOT time.
+
+### Einhasad's Blessing + Extraction Pit
+* If you plan to plains farm for an hour after collecting herbs, use S-grade E. Blessings, otherwise A-grade.
+* Prioritize yellow herbs, 50 yellow herbs can be crafted into S-grade E. Blessings.
 
 ### Subquest Missions and scrolls
-
-Only do A+ scroll quests, never ever do B or C scrolls as the rewards for using the subquest spot is laughably low. Once you finish the first five, you can spend 50 red diamonds to do an additional 5. Reset the subquest count by entering your inventory and clicking reset counts.
-
+* Only do A+ scroll quests, never do B or C scrolls as the rewards for using the subquest spot is laughably low.
+* Once you finish the first five, you can spend 50/100/200 red diamonds to do an additional 5.
+* Reset the subquest count by entering your inventory and clicking reset counts.
 ![](https://gyazo.com/3a9626c10d5983fc0692943e30882c25)
-
-### Mechanics that require a competent group
-1. Clan + Allies fireplace time
-2. HOT group farming
