@@ -16,11 +16,11 @@ This page serves as a descriptive summary of possible ways of getting EXP, and h
 ## Tips about easy shit that anyone can do
 
 ### Daily Missions
-* The trick here is to maximize your chances of getting R and S daily quests.
-* Refresh when you have 2-3 daily quests that're not R or S.
-* Dailies auto-complete on their over time, never spend time to explicitly complete them.
-* Never ever spend red jewels on `Refresh to Highest Grade`. (TODO: link to resource management page)
-* Prioritize these missions highly, as waiting to refresh can be very time consuming
+* The trick here is to maximize your chances of getting S/R daily quests.
+* Refresh when you have 2+ daily quests that are not S/R.
+* Dailies auto-complete on their own over time, never spend adena to explicitly complete them.
+* Never ever spend `red jewels` to `Refresh to Highest Grade`. (TODO: link to resource management page)
+* Prioritize these missions highly, as waiting for time-consuming dailies to complete can be very time consuming.
 
 ### Subquest Missions and scrolls
 * Only do A+ scroll quests, never do B or C scrolls.
