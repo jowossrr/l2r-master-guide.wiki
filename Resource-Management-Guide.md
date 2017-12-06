@@ -10,8 +10,6 @@ No matter how much money you throw at the game, without proper resource manageme
 
 **Hoarding a resource is not recommended, spending them in a sustainable matter will drastically speed up your progression**
 
-### TL;DR POINT FORM NOTES ON SHIT YOU'RE PROBABLY NOT DOING.
-
 ## Summary of value
 
 TODO: Fill this shit in or do a dynamic webtool.
