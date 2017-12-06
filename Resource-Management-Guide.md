@@ -30,15 +30,45 @@ TODO: Fill this shit in or do a dynamic webtool.
 
 ## Red Diamonds
 
+Probably the most important resource. **Rule of thumb here is to never spend more than you can make.**
+
 ### Where to acquire
-* Buy the Collector Shop => Login Diamond package, for 1000 blue gems you get 2000 red gems.
-* Buy the Daily Benefits => Diamond I package, best value in game at the moment.
+* Buy the Collector Shop => Login Diamond package, for 1000 blue diamonds you get 2000 red gems every week. Repeatable.
+* Buy the Daily Benefits => Diamond I package, best value in game at the moment. Repeatable.
 * PvP in the arena daily and collect rank awards, the higher your rank the more red diamonds you acquire (further proving by utilizing resources to progress you get it all back later).
+* Get 5 Facebook friends, only do it if 100 red diamonds is worth your dignity.
 
 ### Where to spend
-* If F2P, spend at least 30+ red diamonds to arena at least twice more per day. The extra rank points adds up quickly and helps progress your character.
+* Spend at least 30+ red diamonds to arena at least twice more per day. The extra rank points adds up quickly and helps progress your character.
 * Reset your scroll quests at least once a day, this helps you obtain 200k+ exp and 50k+ adena (one of the best value things you can buy).
 * On Thursday, Saturday and Sunday, spend 100 red diamonds and reset the daily dungeon for extra accessory/armor upgrade stones. Only worth doing if you can clear Hard or Very Hard, otherwise skip it.
 * If you can sustain your red diamonds, spend 200 red diamonds and reset the upgrade stone diamonds as needed.
+* Rerolling the substats of your gear so that you can farm faster.
 
 ## Blue Diamonds
+
+### Where to acquire
+
+* Sell everything except armor upgrade stones in the Trading Post. Yes, even those shitty herbs, sell _EVERYTHING_.
+
+### Where to spend
+
+* Buy the Collector Shop => Login Diamond package, for 1000 blue diamonds you get 2000 red gems every week. Repeatable.
+* Buy Armor Upgrade Stones if you can sustain more than 1000 blue diamonds a week to progress faster.
+* If you're market savvy, buy low and sell high on certain items.
+* I never met a person who had enough Blue Diamonds to purchase R/SR gear from the market and not regret it, but who knows.
+
+## Adena
+
+Probably the second most important resource for progression. Once you're done your dailies, Adena is practically impossible to farm. The trick here is to invest Adena responsibly and towards things with the highest CP/adena returns.
+
+### Where to acquire
+* Daily grind stuff such as dungeons and quests.
+* Resetting your scroll quests up to 3 times a day (First reset costs 5 red diamonds and nets you around 70k adena in quest rewards, assuming A-grade 60+ scrolls).
+* Daily Benefits => Adena I/II isn't a great deal, but it's not bad either. Recommended if you're finding yourself constantly a bit short for A+A combines on a daily basis.
+
+### How to spend (or not spend)
+* Never-fucking-ever do what I did and level up B-grade items to combine to A. The total cost was ~110,000 adena, a piece of A-grade gear is NOT worth that much.
+* Don't suck at math when doing rune pages, check expected returns on each upgrade (8000 adena for a 25% chance at +20 HP? fuuuuuck that.)
+* Focus on A+A=Rare combines, those give you the best returns.
+* Clan donations, see my experience guide.
