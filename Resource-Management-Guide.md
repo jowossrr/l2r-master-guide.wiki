@@ -58,7 +58,7 @@ Probably the most important resource. **Rule of thumb here is to never spend mor
 
 ## Adena
 
-Probably the second most important resource for progression. Once you're done your dailies, Adena is practically impossible to farm. The trick here is to invest Adena responsibly and towards things with the highest CP/adena returns.
+Probably the second most important resource for progression. Once you're done your dailies, Adena is practically impossible to farm. The trick here is to invest Adena towards things with the highest CP/adena returns.
 
 ### Where to acquire
 * Daily grind stuff such as dungeons and quests.
