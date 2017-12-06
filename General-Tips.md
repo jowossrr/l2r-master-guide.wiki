@@ -1,5 +1,16 @@
 # General Tips
 
+## Random tips
+* To easily get the Defeated with One Hit achievement (all skyrocket your achievement points for CP), get the clan attack buff, enter easy Equipment/Experience dungeon, pick up the 50%+ attack buff, turn on soul shot and crit with Missile Bolt. You can further stack this by inviting a class that buff attacks.
+* Do world bosses whenever possible (every 4 hours starting at midnight EST). Just teleporting in and hitting it once will net you a Boss Core.
+* You can get multiple world boss cores if join channel 1, then another channel, then teleporting to a higher tier boss and doing the same thing. For example, ch1 vapar -> ch3 vapar -> ch1 flagan -> ch3 flagan.
+* Join a clan that does fireplaces, fireplaces can give 1-3 levels a week.
+
+### Sustaining
+* Farm elite dungeons to get enough PoB for clan donations.
+* Farm fields to get enough scrolls for next day's subquests.
+* When farming fields, go for mobs that drop cores you can make use of.
+
 ## Equipment
 
 ### Armor + Weapons
