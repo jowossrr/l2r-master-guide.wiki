@@ -62,7 +62,7 @@ Probably the second most important resource for progression. Once you're done yo
 
 ### Where to acquire
 * Daily grind stuff such as dungeons and quests.
-* Resetting your scroll quests up to 3 times a day (First reset costs 5 red diamonds and nets you around 70k adena in quest rewards, assuming A-grade 60+ scrolls).
+* Resetting your scroll quests up to 3 times a day (First reset costs 50 red diamonds and nets you around 70k adena in quest rewards, assuming A-grade 60+ scrolls).
 * Daily Benefits => Adena I/II isn't a great deal, but it's not bad either. Recommended if you're finding yourself constantly a bit short for A+A combines on a daily basis.
 
 ### How to spend (or not spend)
