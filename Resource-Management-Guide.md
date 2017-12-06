@@ -40,7 +40,7 @@ Probably the most important resource. **Rule of thumb here is to never spend mor
 * Spend at least 30+ red diamonds to arena at least twice more per day. The extra rank points adds up quickly and helps progress your character.
 * Reset your scroll quests at least once a day, this helps you obtain 200k+ exp and 50k+ adena (one of the best value things you can buy).
 * On Thursday, Saturday and Sunday, spend 100 red diamonds and reset the daily dungeon for extra accessory/armor upgrade stones. Only worth doing if you can clear Hard or Very Hard, otherwise skip it.
-* If you can sustain your red diamonds, spend 200 red diamonds and reset the upgrade stone diamonds as needed.
+* If you can sustain your red diamonds, spend 200 red diamonds and reset the upgrade stone dungeons as needed.
 * Rerolling the substats of your gear so that you can farm faster.
 
 ## Blue Diamonds
